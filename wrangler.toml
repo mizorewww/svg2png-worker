@@ -1,0 +1,9 @@
+name = "svg2png-worker"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# WASM 模块规则
+[[rules]]
+type = "CompiledWasm"
+globs = ["**/*.wasm"]
+fallthrough = false

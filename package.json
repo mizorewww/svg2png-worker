@@ -1,0 +1,29 @@
+{
+  "name": "svg2png-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker to convert SVG to PNG",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --experimental-strip-types test/api.test.ts 2>/dev/null || node test/api.test.ts"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "svg",
+    "png",
+    "converter"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260203.0",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.62.0"
+  }
+}
